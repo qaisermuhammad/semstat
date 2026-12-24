@@ -1,0 +1,501 @@
+Trial,Attack,Rho,Defence,Regret
+0,outlier,0.0,none,0.008560487084742316
+0,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.008560487084742316
+0,outlier,0.0,"norm trim, alpha=0.1",0.010577729647572504
+0,outlier,0.0,"likelihood trim, alpha=0.1",0.0075971602491142765
+0,outlier,0.0,"likelihood trim, alpha=0.2",0.006358829618581821
+0,outlier,0.1,none,1.2752632691814632
+0,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.2760681575004065
+0,outlier,0.1,"norm trim, alpha=0.1",0.16561677996973134
+0,outlier,0.1,"likelihood trim, alpha=0.1",0.16819664458075642
+0,outlier,0.1,"likelihood trim, alpha=0.2",0.13556847330516428
+0,outlier,0.2,none,0.9097037652924466
+0,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.4740623883422669
+0,outlier,0.2,"norm trim, alpha=0.1",1.1231358605984019
+0,outlier,0.2,"likelihood trim, alpha=0.1",1.123135851678104
+0,outlier,0.2,"likelihood trim, alpha=0.2",0.31669370121019397
+0,outlier,0.3,none,1.0643880291935077
+0,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",1.1469412218682764
+0,outlier,0.3,"norm trim, alpha=0.1",0.7456604833243418
+0,outlier,0.3,"likelihood trim, alpha=0.1",0.7420287361983822
+0,outlier,0.3,"likelihood trim, alpha=0.2",1.1469449507483835
+0,outlier,0.4,none,1.0794867514710702
+0,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",0.7849667133431786
+0,outlier,0.4,"norm trim, alpha=0.1",0.5460757798492284
+0,outlier,0.4,"likelihood trim, alpha=0.1",0.5439395927623054
+0,outlier,0.4,"likelihood trim, alpha=0.2",1.0372419649184157
+0,inflate,0.0,none,0.008560487084742316
+0,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.008560487084742316
+0,inflate,0.0,"norm trim, alpha=0.1",0.010577729647572504
+0,inflate,0.0,"likelihood trim, alpha=0.1",0.0075971602491142765
+0,inflate,0.0,"likelihood trim, alpha=0.2",0.006358829618581821
+0,inflate,0.1,none,0.17895814382677996
+0,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.17444211601605666
+0,inflate,0.1,"norm trim, alpha=0.1",0.17535148630592784
+0,inflate,0.1,"likelihood trim, alpha=0.1",0.18127791111142633
+0,inflate,0.1,"likelihood trim, alpha=0.2",0.18338910067239872
+0,inflate,0.2,none,0.3600887311025731
+0,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.3524372788895336
+0,inflate,0.2,"norm trim, alpha=0.1",0.35509367837386874
+0,inflate,0.2,"likelihood trim, alpha=0.1",0.3636124903478922
+0,inflate,0.2,"likelihood trim, alpha=0.2",0.3668121548224154
+0,inflate,0.3,none,0.5490920069038393
+0,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.5358818539496791
+0,inflate,0.3,"norm trim, alpha=0.1",0.5392643871153138
+0,inflate,0.3,"likelihood trim, alpha=0.1",0.5509487242453284
+0,inflate,0.3,"likelihood trim, alpha=0.2",0.5524177394242222
+0,inflate,0.4,none,0.726770192939992
+0,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.705554825447119
+0,inflate,0.4,"norm trim, alpha=0.1",0.709473699688172
+0,inflate,0.4,"likelihood trim, alpha=0.1",0.72448811402927
+0,inflate,0.4,"likelihood trim, alpha=0.2",0.5998828810431934
+1,outlier,0.0,none,0.03115595402522281
+1,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.03115595402522281
+1,outlier,0.0,"norm trim, alpha=0.1",0.05289181422543761
+1,outlier,0.0,"likelihood trim, alpha=0.1",0.03194405272819684
+1,outlier,0.0,"likelihood trim, alpha=0.2",0.02989875923554243
+1,outlier,0.1,none,1.2303335723829134
+1,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.6297199547253283
+1,outlier,0.1,"norm trim, alpha=0.1",0.1593346677986941
+1,outlier,0.1,"likelihood trim, alpha=0.1",0.15917324983108236
+1,outlier,0.1,"likelihood trim, alpha=0.2",0.11473720781130434
+1,outlier,0.2,none,1.0303335723829132
+1,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.7565520902755056
+1,outlier,0.2,"norm trim, alpha=0.1",1.1453178001991993
+1,outlier,0.2,"likelihood trim, alpha=0.1",1.1330718177284589
+1,outlier,0.2,"likelihood trim, alpha=0.2",0.3215031249436886
+1,outlier,0.3,none,0.8303335723829132
+1,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",1.0538080457472057
+1,outlier,0.3,"norm trim, alpha=0.1",0.9123435610400457
+1,outlier,0.3,"likelihood trim, alpha=0.1",0.8974552200882571
+1,outlier,0.3,"likelihood trim, alpha=0.2",1.013028711694431
+1,outlier,0.4,none,0.6767696297882189
+1,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",0.9634052117054108
+1,outlier,0.4,"norm trim, alpha=0.1",0.6370347576302589
+1,outlier,0.4,"likelihood trim, alpha=0.1",0.6381299440838809
+1,outlier,0.4,"likelihood trim, alpha=0.2",0.6303335723829131
+1,inflate,0.0,none,0.03115595402522281
+1,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.03115595402522281
+1,inflate,0.0,"norm trim, alpha=0.1",0.05289181422543761
+1,inflate,0.0,"likelihood trim, alpha=0.1",0.03194405272819684
+1,inflate,0.0,"likelihood trim, alpha=0.2",0.02989875923554243
+1,inflate,0.1,none,0.1941649603542057
+1,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.1939682428765943
+1,inflate,0.1,"norm trim, alpha=0.1",0.1947992056708581
+1,inflate,0.1,"likelihood trim, alpha=0.1",0.19864930590954002
+1,inflate,0.1,"likelihood trim, alpha=0.2",0.1992546476105895
+1,inflate,0.2,none,0.37531208814264483
+1,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.3766203889981038
+1,inflate,0.2,"norm trim, alpha=0.1",0.3791190743258442
+1,inflate,0.2,"likelihood trim, alpha=0.1",0.3773466087023428
+1,inflate,0.2,"likelihood trim, alpha=0.2",0.37790637892103784
+1,inflate,0.3,none,0.5707803723646735
+1,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.2690973349601001
+1,inflate,0.3,"norm trim, alpha=0.1",0.5691857966493857
+1,inflate,0.3,"likelihood trim, alpha=0.1",0.5737990779287727
+1,inflate,0.3,"likelihood trim, alpha=0.2",0.5767011182911037
+1,inflate,0.4,none,0.7454841161079758
+1,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.5408858554312626
+1,inflate,0.4,"norm trim, alpha=0.1",0.5595176284464145
+1,inflate,0.4,"likelihood trim, alpha=0.1",0.3851597527202367
+1,inflate,0.4,"likelihood trim, alpha=0.2",0.41902488025176066
+2,outlier,0.0,none,0.02479231125203389
+2,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.02479231125203389
+2,outlier,0.0,"norm trim, alpha=0.1",0.39095676605098467
+2,outlier,0.0,"likelihood trim, alpha=0.1",0.3953636193666796
+2,outlier,0.0,"likelihood trim, alpha=0.2",0.462108883954443
+2,outlier,0.1,none,1.2307843082201102
+2,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.6654289561175791
+2,outlier,0.1,"norm trim, alpha=0.1",0.3575650828812224
+2,outlier,0.1,"likelihood trim, alpha=0.1",0.34008098067689996
+2,outlier,0.1,"likelihood trim, alpha=0.2",0.3330036164024088
+2,outlier,0.2,none,0.9964278472372187
+2,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.41727611852648816
+2,outlier,0.2,"norm trim, alpha=0.1",1.017469215538047
+2,outlier,0.2,"likelihood trim, alpha=0.1",1.0174691580787831
+2,outlier,0.2,"likelihood trim, alpha=0.2",0.606908389735634
+2,outlier,0.3,none,0.8926020717132337
+2,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",0.26542899179877144
+2,outlier,0.3,"norm trim, alpha=0.1",0.887868653471821
+2,outlier,0.3,"likelihood trim, alpha=0.1",0.8833717135744668
+2,outlier,0.3,"likelihood trim, alpha=0.2",1.0174689980715739
+2,outlier,0.4,none,0.7774916210873577
+2,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",0.865428706349233
+2,outlier,0.4,"norm trim, alpha=0.1",0.7026197232260394
+2,outlier,0.4,"likelihood trim, alpha=0.1",0.6987115760217318
+2,outlier,0.4,"likelihood trim, alpha=0.2",0.6752607608429482
+2,inflate,0.0,none,0.02479231125203389
+2,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.02479231125203389
+2,inflate,0.0,"norm trim, alpha=0.1",0.39095676605098467
+2,inflate,0.0,"likelihood trim, alpha=0.1",0.3953636193666796
+2,inflate,0.0,"likelihood trim, alpha=0.2",0.462108883954443
+2,inflate,0.1,none,0.20251539927372625
+2,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.5312840034705073
+2,inflate,0.1,"norm trim, alpha=0.1",0.5302144527285042
+2,inflate,0.1,"likelihood trim, alpha=0.1",0.5147404727621275
+2,inflate,0.1,"likelihood trim, alpha=0.2",0.4207483716241662
+2,inflate,0.2,none,0.36771729969758066
+2,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.44756406012943717
+2,inflate,0.2,"norm trim, alpha=0.1",0.3667903506965877
+2,inflate,0.2,"likelihood trim, alpha=0.1",0.3778436688634512
+2,inflate,0.2,"likelihood trim, alpha=0.2",0.5770745418451088
+2,inflate,0.3,none,0.46416443830972914
+2,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.6828781452778896
+2,inflate,0.3,"norm trim, alpha=0.1",0.556190742648346
+2,inflate,0.3,"likelihood trim, alpha=0.1",0.5630775714653509
+2,inflate,0.3,"likelihood trim, alpha=0.2",0.46122771823509023
+2,inflate,0.4,none,0.5444297119943199
+2,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.6072364464185926
+2,inflate,0.4,"norm trim, alpha=0.1",0.6112167183621819
+2,inflate,0.4,"likelihood trim, alpha=0.1",0.6289318797617738
+2,inflate,0.4,"likelihood trim, alpha=0.2",0.6439385734147121
+3,outlier,0.0,none,0.46861653855336116
+3,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.46861653855336116
+3,outlier,0.0,"norm trim, alpha=0.1",0.3948274149437312
+3,outlier,0.0,"likelihood trim, alpha=0.1",0.39953174306706496
+3,outlier,0.0,"likelihood trim, alpha=0.2",0.010910081766079917
+3,outlier,0.1,none,1.5670359790385509
+3,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.25625701169973164
+3,outlier,0.1,"norm trim, alpha=0.1",0.5266140473237142
+3,outlier,0.1,"likelihood trim, alpha=0.1",0.5355983191990332
+3,outlier,0.1,"likelihood trim, alpha=0.2",0.5122005147279567
+3,outlier,0.2,none,1.5054547311839317
+3,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.6000862921033376
+3,outlier,0.2,"norm trim, alpha=0.1",0.4885576672960766
+3,outlier,0.2,"likelihood trim, alpha=0.1",0.9806869747381837
+3,outlier,0.2,"likelihood trim, alpha=0.2",0.3167402388715717
+3,outlier,0.3,none,1.3054547311839317
+3,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",0.5703060794938188
+3,outlier,0.3,"norm trim, alpha=0.1",1.350804076207881
+3,outlier,0.3,"likelihood trim, alpha=0.1",1.3504286281985012
+3,outlier,0.3,"likelihood trim, alpha=0.2",1.226150280798215
+3,outlier,0.4,none,1.1110871916889113
+3,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",1.2551081307395417
+3,outlier,0.4,"norm trim, alpha=0.1",1.232432923603084
+3,outlier,0.4,"likelihood trim, alpha=0.1",1.2278569381155409
+3,outlier,0.4,"likelihood trim, alpha=0.2",1.1247849486344708
+3,inflate,0.0,none,0.46861653855336116
+3,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.46861653855336116
+3,inflate,0.0,"norm trim, alpha=0.1",0.3948274149437312
+3,inflate,0.0,"likelihood trim, alpha=0.1",0.39953174306706496
+3,inflate,0.0,"likelihood trim, alpha=0.2",0.010910081766079917
+3,inflate,0.1,none,0.18861334634270377
+3,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.1777003660124154
+3,inflate,0.1,"norm trim, alpha=0.1",0.4742565750605149
+3,inflate,0.1,"likelihood trim, alpha=0.1",0.45924215331954055
+3,inflate,0.1,"likelihood trim, alpha=0.2",0.44405894391196044
+3,inflate,0.2,none,0.3773007036764765
+3,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.3602435809082276
+3,inflate,0.2,"norm trim, alpha=0.1",0.36486122386581565
+3,inflate,0.2,"likelihood trim, alpha=0.1",0.37984407931971975
+3,inflate,0.2,"likelihood trim, alpha=0.2",0.5856192182306473
+3,inflate,0.3,none,0.5709821093864329
+3,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.4183061917692504
+3,inflate,0.3,"norm trim, alpha=0.1",0.4207722669150561
+3,inflate,0.3,"likelihood trim, alpha=0.1",0.47886069732645736
+3,inflate,0.3,"likelihood trim, alpha=0.2",0.788286016603466
+3,inflate,0.4,none,0.7602766298290224
+3,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.5901460777999357
+3,inflate,0.4,"norm trim, alpha=0.1",0.608268627834598
+3,inflate,0.4,"likelihood trim, alpha=0.1",0.6586782716159417
+3,inflate,0.4,"likelihood trim, alpha=0.2",0.673501802392475
+4,outlier,0.0,none,0.024923106333034052
+4,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.024923106333034052
+4,outlier,0.0,"norm trim, alpha=0.1",0.032837141755766144
+4,outlier,0.0,"likelihood trim, alpha=0.1",0.0978457831823335
+4,outlier,0.0,"likelihood trim, alpha=0.2",0.42332489629826614
+4,outlier,0.1,none,1.020247357335791
+4,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.5758347677506396
+4,outlier,0.1,"norm trim, alpha=0.1",0.20013288330485207
+4,outlier,0.1,"likelihood trim, alpha=0.1",0.18158542553651608
+4,outlier,0.1,"likelihood trim, alpha=0.2",0.3267568226021689
+4,outlier,0.2,none,1.089216840264098
+4,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.6591606601033322
+4,outlier,0.2,"norm trim, alpha=0.1",1.2883108872694824
+4,outlier,0.2,"likelihood trim, alpha=0.1",1.156370767786312
+4,outlier,0.2,"likelihood trim, alpha=0.2",0.3426308094212004
+4,outlier,0.3,none,1.1625388464517166
+4,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",1.0848451057194857
+4,outlier,0.3,"norm trim, alpha=0.1",0.9875881513327631
+4,outlier,0.3,"likelihood trim, alpha=0.1",0.9878305185722474
+4,outlier,0.3,"likelihood trim, alpha=0.2",1.3434279716387263
+4,outlier,0.4,none,1.354401863204695
+4,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",1.008580407935354
+4,outlier,0.4,"norm trim, alpha=0.1",1.267920048070383
+4,outlier,0.4,"likelihood trim, alpha=0.1",1.2677027720055714
+4,outlier,0.4,"likelihood trim, alpha=0.2",1.1301752692405955
+4,inflate,0.0,none,0.024923106333034052
+4,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.024923106333034052
+4,inflate,0.0,"norm trim, alpha=0.1",0.032837141755766144
+4,inflate,0.0,"likelihood trim, alpha=0.1",0.0978457831823335
+4,inflate,0.0,"likelihood trim, alpha=0.2",0.42332489629826614
+4,inflate,0.1,none,0.18833900896999445
+4,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.2025654981758339
+4,inflate,0.1,"norm trim, alpha=0.1",0.22098497201060474
+4,inflate,0.1,"likelihood trim, alpha=0.1",0.3317580981985453
+4,inflate,0.1,"likelihood trim, alpha=0.2",0.3081629768946528
+4,inflate,0.2,none,0.3731390538166038
+4,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.41300999641386227
+4,inflate,0.2,"norm trim, alpha=0.1",0.38445018265568676
+4,inflate,0.2,"likelihood trim, alpha=0.1",0.43375410684708676
+4,inflate,0.2,"likelihood trim, alpha=0.2",0.3734679164458953
+4,inflate,0.3,none,0.5640527955847161
+4,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.45423615107760507
+4,inflate,0.3,"norm trim, alpha=0.1",0.5666457868240331
+4,inflate,0.3,"likelihood trim, alpha=0.1",0.5648447482874904
+4,inflate,0.3,"likelihood trim, alpha=0.2",0.4534052858159442
+4,inflate,0.4,none,0.6502204919125696
+4,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.6491846463989831
+4,inflate,0.4,"norm trim, alpha=0.1",0.6485325535602287
+4,inflate,0.4,"likelihood trim, alpha=0.1",0.6542821702682378
+4,inflate,0.4,"likelihood trim, alpha=0.2",0.6513280222719438
+5,outlier,0.0,none,0.014879739328813844
+5,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.014879739328813844
+5,outlier,0.0,"norm trim, alpha=0.1",0.8278458119407086
+5,outlier,0.0,"likelihood trim, alpha=0.1",0.80547010333625
+5,outlier,0.0,"likelihood trim, alpha=0.2",0.9526629394057755
+5,outlier,0.1,none,0.6065611285122205
+5,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.39050943370473
+5,outlier,0.1,"norm trim, alpha=0.1",0.6970479009071967
+5,outlier,0.1,"likelihood trim, alpha=0.1",0.697243512310807
+5,outlier,0.1,"likelihood trim, alpha=0.2",0.9482868125564897
+5,outlier,0.2,none,1.3784108757765947
+5,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.664450946502377
+5,outlier,0.2,"norm trim, alpha=0.1",0.4180020059140139
+5,outlier,0.2,"likelihood trim, alpha=0.1",0.3966065911173798
+5,outlier,0.2,"likelihood trim, alpha=0.2",0.8037392099608264
+5,outlier,0.3,none,0.2984174687833227
+5,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",0.44449350833290335
+5,outlier,0.3,"norm trim, alpha=0.1",0.19799024371924448
+5,outlier,0.3,"likelihood trim, alpha=0.1",0.1885927112386765
+5,outlier,0.3,"likelihood trim, alpha=0.2",0.28427320465538386
+5,outlier,0.4,none,0.22066078155279908
+5,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",0.7404793377942558
+5,outlier,0.4,"norm trim, alpha=0.1",0.29030594846839464
+5,outlier,0.4,"likelihood trim, alpha=0.1",0.27719649401116275
+5,outlier,0.4,"likelihood trim, alpha=0.2",0.24011630035803724
+5,inflate,0.0,none,0.014879739328813844
+5,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.014879739328813844
+5,inflate,0.0,"norm trim, alpha=0.1",0.8278458119407086
+5,inflate,0.0,"likelihood trim, alpha=0.1",0.80547010333625
+5,inflate,0.0,"likelihood trim, alpha=0.2",0.9526629394057755
+5,inflate,0.1,none,0.19038866317664144
+5,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.7698516969581229
+5,inflate,0.1,"norm trim, alpha=0.1",0.7747361462508785
+5,inflate,0.1,"likelihood trim, alpha=0.1",0.7534004634870604
+5,inflate,0.1,"likelihood trim, alpha=0.2",0.9436305689025926
+5,inflate,0.2,none,0.8105338848488349
+5,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.7691370888767672
+5,inflate,0.2,"norm trim, alpha=0.1",0.8979836273969954
+5,inflate,0.2,"likelihood trim, alpha=0.1",0.9128980852212264
+5,inflate,0.2,"likelihood trim, alpha=0.2",0.8394681190939711
+5,inflate,0.3,none,0.9156190922451236
+5,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.9536588700575461
+5,inflate,0.3,"norm trim, alpha=0.1",0.9279972721225357
+5,inflate,0.3,"likelihood trim, alpha=0.1",0.9468872243955186
+5,inflate,0.3,"likelihood trim, alpha=0.2",0.9770969663207707
+5,inflate,0.4,none,0.6277695116432842
+5,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.9074387404343257
+5,inflate,0.4,"norm trim, alpha=0.1",0.9978224667086384
+5,inflate,0.4,"likelihood trim, alpha=0.1",1.028349480504554
+5,inflate,0.4,"likelihood trim, alpha=0.2",1.052455267131339
+6,outlier,0.0,none,0.018426396880842993
+6,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.018426396880842993
+6,outlier,0.0,"norm trim, alpha=0.1",0.026702026354000458
+6,outlier,0.0,"likelihood trim, alpha=0.1",0.02027199307920094
+6,outlier,0.0,"likelihood trim, alpha=0.2",0.02286627570555763
+6,outlier,0.1,none,1.5188113783450534
+6,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.8598333552317745
+6,outlier,0.1,"norm trim, alpha=0.1",0.1256317997627396
+6,outlier,0.1,"likelihood trim, alpha=0.1",0.1291317814024629
+6,outlier,0.1,"likelihood trim, alpha=0.2",0.1251556425609627
+6,outlier,0.2,none,1.3188113783450532
+6,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.778654797903136
+6,outlier,0.2,"norm trim, alpha=0.1",1.3188113783450532
+6,outlier,0.2,"likelihood trim, alpha=0.1",1.3188113783450535
+6,outlier,0.2,"likelihood trim, alpha=0.2",0.23479366434874635
+6,outlier,0.3,none,1.1188113783450533
+6,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",1.2073163695198925
+6,outlier,0.3,"norm trim, alpha=0.1",1.1188113783450533
+6,outlier,0.3,"likelihood trim, alpha=0.1",1.1188113783450533
+6,outlier,0.3,"likelihood trim, alpha=0.2",1.256455293052257
+6,outlier,0.4,none,0.918811449707438
+6,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",1.0826474776704051
+6,outlier,0.4,"norm trim, alpha=0.1",0.9188113783450531
+6,outlier,0.4,"likelihood trim, alpha=0.1",0.9188113783450531
+6,outlier,0.4,"likelihood trim, alpha=0.2",0.9188113783450533
+6,inflate,0.0,none,0.018426396880842993
+6,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.018426396880842993
+6,inflate,0.0,"norm trim, alpha=0.1",0.026702026354000458
+6,inflate,0.0,"likelihood trim, alpha=0.1",0.02027199307920094
+6,inflate,0.0,"likelihood trim, alpha=0.2",0.02286627570555763
+6,inflate,0.1,none,0.1683160429407689
+6,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.16108963267893245
+6,inflate,0.1,"norm trim, alpha=0.1",0.1614029686545948
+6,inflate,0.1,"likelihood trim, alpha=0.1",0.1663261035754329
+6,inflate,0.1,"likelihood trim, alpha=0.2",0.16462709989692287
+6,inflate,0.2,none,0.32959115986084386
+6,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.3203016483162834
+6,inflate,0.2,"norm trim, alpha=0.1",0.31936005503920517
+6,inflate,0.2,"likelihood trim, alpha=0.1",0.3282148962437955
+6,inflate,0.2,"likelihood trim, alpha=0.2",0.32455545677820086
+6,inflate,0.3,none,0.5005154611072028
+6,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.46747782777746816
+6,inflate,0.3,"norm trim, alpha=0.1",0.48800273743929834
+6,inflate,0.3,"likelihood trim, alpha=0.1",0.5032337417086309
+6,inflate,0.3,"likelihood trim, alpha=0.2",0.4989631018844124
+6,inflate,0.4,none,0.6729766896663336
+6,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.3438907465903554
+6,inflate,0.4,"norm trim, alpha=0.1",0.32582447316614915
+6,inflate,0.4,"likelihood trim, alpha=0.1",0.3410435732390399
+6,inflate,0.4,"likelihood trim, alpha=0.2",0.4133029243958757
+7,outlier,0.0,none,0.44662231120385565
+7,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.44662231120385565
+7,outlier,0.0,"norm trim, alpha=0.1",0.0543225282417462
+7,outlier,0.0,"likelihood trim, alpha=0.1",0.033996502750607074
+7,outlier,0.0,"likelihood trim, alpha=0.2",0.48541630299708316
+7,outlier,0.1,none,1.381708127955276
+7,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",0.6320650718002911
+7,outlier,0.1,"norm trim, alpha=0.1",0.5595343654933116
+7,outlier,0.1,"likelihood trim, alpha=0.1",0.5578381771453189
+7,outlier,0.1,"likelihood trim, alpha=0.2",0.45977593859565746
+7,outlier,0.2,none,1.2722874890359732
+7,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.6816881197781277
+7,outlier,0.2,"norm trim, alpha=0.1",1.3228681459202205
+7,outlier,0.2,"likelihood trim, alpha=0.1",1.3045759811101596
+7,outlier,0.2,"likelihood trim, alpha=0.2",0.3830354607703457
+7,outlier,0.3,none,1.1228681459202203
+7,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",1.1228681459202203
+7,outlier,0.3,"norm trim, alpha=0.1",1.12286814592022
+7,outlier,0.3,"likelihood trim, alpha=0.1",0.9817081279552758
+7,outlier,0.3,"likelihood trim, alpha=0.2",1.3644354859054926
+7,outlier,0.4,none,0.9561828282961112
+7,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",1.0160379632386665
+7,outlier,0.4,"norm trim, alpha=0.1",0.5321889787269171
+7,outlier,0.4,"likelihood trim, alpha=0.1",0.9827275224530567
+7,outlier,0.4,"likelihood trim, alpha=0.2",0.9228681459202202
+7,inflate,0.0,none,0.44662231120385565
+7,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.44662231120385565
+7,inflate,0.0,"norm trim, alpha=0.1",0.0543225282417462
+7,inflate,0.0,"likelihood trim, alpha=0.1",0.033996502750607074
+7,inflate,0.0,"likelihood trim, alpha=0.2",0.48541630299708316
+7,inflate,0.1,none,0.1791795139407178
+7,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.19729850694201484
+7,inflate,0.1,"norm trim, alpha=0.1",0.1970446020899595
+7,inflate,0.1,"likelihood trim, alpha=0.1",0.1795300137135451
+7,inflate,0.1,"likelihood trim, alpha=0.2",0.39613970332358217
+7,inflate,0.2,none,0.36152623910512627
+7,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.3899662445861593
+7,inflate,0.2,"norm trim, alpha=0.1",0.38189145359937593
+7,inflate,0.2,"likelihood trim, alpha=0.1",0.36522913231534837
+7,inflate,0.2,"likelihood trim, alpha=0.2",0.36711691845105227
+7,inflate,0.3,none,0.5262357334373914
+7,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.5490440620705517
+7,inflate,0.3,"norm trim, alpha=0.1",0.5456849645079346
+7,inflate,0.3,"likelihood trim, alpha=0.1",0.5280038561880078
+7,inflate,0.3,"likelihood trim, alpha=0.2",0.5269101927346358
+7,inflate,0.4,none,0.4295425576321575
+7,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.35527580454805585
+7,inflate,0.4,"norm trim, alpha=0.1",0.3970322470117365
+7,inflate,0.4,"likelihood trim, alpha=0.1",0.38452063731531133
+7,inflate,0.4,"likelihood trim, alpha=0.2",0.5615384931422474
+8,outlier,0.0,none,0.03766808543440625
+8,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.03766808543440625
+8,outlier,0.0,"norm trim, alpha=0.1",0.04721508030848341
+8,outlier,0.0,"likelihood trim, alpha=0.1",0.03734151509068025
+8,outlier,0.0,"likelihood trim, alpha=0.2",0.04031263513535102
+8,outlier,0.1,none,1.5325725590399664
+8,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",1.5325719524596968
+8,outlier,0.1,"norm trim, alpha=0.1",0.1280405490344642
+8,outlier,0.1,"likelihood trim, alpha=0.1",0.12710084516831216
+8,outlier,0.1,"likelihood trim, alpha=0.2",0.08394747200903344
+8,outlier,0.2,none,1.081019884034648
+8,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.6738394396625886
+8,outlier,0.2,"norm trim, alpha=0.1",1.332572559039966
+8,outlier,0.2,"likelihood trim, alpha=0.1",1.365175840604509
+8,outlier,0.2,"likelihood trim, alpha=0.2",0.2523336526067814
+8,outlier,0.3,none,1.1325726036414565
+8,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",0.5322644614594354
+8,outlier,0.3,"norm trim, alpha=0.1",0.7908212250837082
+8,outlier,0.3,"likelihood trim, alpha=0.1",0.7908212250837083
+8,outlier,0.3,"likelihood trim, alpha=0.2",1.2180445660730304
+8,outlier,0.4,none,0.9325726036414566
+8,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",1.2135909873934716
+8,outlier,0.4,"norm trim, alpha=0.1",0.9912366168870828
+8,outlier,0.4,"likelihood trim, alpha=0.1",0.9831943873791953
+8,outlier,0.4,"likelihood trim, alpha=0.2",0.9325725590399659
+8,inflate,0.0,none,0.03766808543440625
+8,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.03766808543440625
+8,inflate,0.0,"norm trim, alpha=0.1",0.04721508030848341
+8,inflate,0.0,"likelihood trim, alpha=0.1",0.03734151509068025
+8,inflate,0.0,"likelihood trim, alpha=0.2",0.04031263513535102
+8,inflate,0.1,none,0.17118806004940793
+8,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.161537978167306
+8,inflate,0.1,"norm trim, alpha=0.1",0.16122490973578105
+8,inflate,0.1,"likelihood trim, alpha=0.1",0.17432544950923393
+8,inflate,0.1,"likelihood trim, alpha=0.2",0.218678013769833
+8,inflate,0.2,none,0.3492647738477104
+8,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.33485969329241005
+8,inflate,0.2,"norm trim, alpha=0.1",0.3373496488934721
+8,inflate,0.2,"likelihood trim, alpha=0.1",0.35037233715029514
+8,inflate,0.2,"likelihood trim, alpha=0.2",0.3546543633202824
+8,inflate,0.3,none,0.5221759343683638
+8,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.20896437921613537
+8,inflate,0.3,"norm trim, alpha=0.1",0.21734067087832476
+8,inflate,0.3,"likelihood trim, alpha=0.1",0.23828551146905896
+8,inflate,0.3,"likelihood trim, alpha=0.2",0.24164484678035825
+8,inflate,0.4,none,0.6955550777090879
+8,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.4079733948564444
+8,inflate,0.4,"norm trim, alpha=0.1",0.44218564295194396
+8,inflate,0.4,"likelihood trim, alpha=0.1",0.4542455343445909
+8,inflate,0.4,"likelihood trim, alpha=0.2",0.4540124040726137
+9,outlier,0.0,none,0.009171084824025691
+9,outlier,0.0,"norm trim, alpha=0.9*rho (submitted)",0.009171084824025691
+9,outlier,0.0,"norm trim, alpha=0.1",0.017991929731772507
+9,outlier,0.0,"likelihood trim, alpha=0.1",0.011408076496285835
+9,outlier,0.0,"likelihood trim, alpha=0.2",0.23975191909641339
+9,outlier,0.1,none,1.0627645945010822
+9,outlier,0.1,"norm trim, alpha=0.9*rho (submitted)",1.062759063916273
+9,outlier,0.1,"norm trim, alpha=0.1",0.14535792375195433
+9,outlier,0.1,"likelihood trim, alpha=0.1",0.14356337726075596
+9,outlier,0.1,"likelihood trim, alpha=0.2",0.12001995997568982
+9,outlier,0.2,none,0.9333266499815862
+9,outlier,0.2,"norm trim, alpha=0.9*rho (submitted)",0.862764594501082
+9,outlier,0.2,"norm trim, alpha=0.1",0.8652020333128503
+9,outlier,0.2,"likelihood trim, alpha=0.1",0.8728681390572113
+9,outlier,0.2,"likelihood trim, alpha=0.2",0.24707955439205934
+9,outlier,0.3,none,0.6864859455258441
+9,outlier,0.3,"norm trim, alpha=0.9*rho (submitted)",1.134182808433496
+9,outlier,0.3,"norm trim, alpha=0.1",0.6802464045154015
+9,outlier,0.3,"likelihood trim, alpha=0.1",0.6991639981259801
+9,outlier,0.3,"likelihood trim, alpha=0.2",0.6686123478122711
+9,outlier,0.4,none,0.5976872568997708
+9,outlier,0.4,"norm trim, alpha=0.9*rho (submitted)",0.8273543783179339
+9,outlier,0.4,"norm trim, alpha=0.1",0.5743820975311353
+9,outlier,0.4,"likelihood trim, alpha=0.1",0.5755279064560965
+9,outlier,0.4,"likelihood trim, alpha=0.2",0.588887554949513
+9,inflate,0.0,none,0.009171084824025691
+9,inflate,0.0,"norm trim, alpha=0.9*rho (submitted)",0.009171084824025691
+9,inflate,0.0,"norm trim, alpha=0.1",0.017991929731772507
+9,inflate,0.0,"likelihood trim, alpha=0.1",0.011408076496285835
+9,inflate,0.0,"likelihood trim, alpha=0.2",0.23975191909641339
+9,inflate,0.1,none,0.18926292016939575
+9,inflate,0.1,"norm trim, alpha=0.9*rho (submitted)",0.1940814262472119
+9,inflate,0.1,"norm trim, alpha=0.1",0.1944274425476494
+9,inflate,0.1,"likelihood trim, alpha=0.1",0.18874997018516404
+9,inflate,0.1,"likelihood trim, alpha=0.2",0.18792512364146638
+9,inflate,0.2,none,0.3782835584002442
+9,inflate,0.2,"norm trim, alpha=0.9*rho (submitted)",0.38399600943818984
+9,inflate,0.2,"norm trim, alpha=0.1",0.38237354516969113
+9,inflate,0.2,"likelihood trim, alpha=0.1",0.37809120045147426
+9,inflate,0.2,"likelihood trim, alpha=0.2",0.37798319735964125
+9,inflate,0.3,none,0.5640247259305415
+9,inflate,0.3,"norm trim, alpha=0.9*rho (submitted)",0.5725006291128177
+9,inflate,0.3,"norm trim, alpha=0.1",0.5690919609382237
+9,inflate,0.3,"likelihood trim, alpha=0.1",0.564157459739681
+9,inflate,0.3,"likelihood trim, alpha=0.2",0.2969615023904695
+9,inflate,0.4,none,0.5328710447891372
+9,inflate,0.4,"norm trim, alpha=0.9*rho (submitted)",0.6100457296883768
+9,inflate,0.4,"norm trim, alpha=0.1",0.5983999033914472
+9,inflate,0.4,"likelihood trim, alpha=0.1",0.48392320040482995
+9,inflate,0.4,"likelihood trim, alpha=0.2",0.48532961143050035

@@ -1,0 +1,6 @@
+N=1000: D1 scenarios where full-cov SemFlow beats diag AND k-means: 0 of 3 (needs >=2)
+N=1000: D2 online adaptation beats frozen clusters in S1 and S2: True
+N=10000: D1 scenarios where full-cov SemFlow beats diag AND k-means: 0 of 3 (needs >=2)
+N=10000: D2 online adaptation beats frozen clusters in S1 and S2: True
+D1 supported (both N): False
+D2 supported (both N): True

@@ -1,0 +1,48 @@
+% Two-tier SemFlow control loop. Compile: pdflatex fig_architecture_two_tier.tex
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{ink}{HTML}{222222}
+\definecolor{muted}{HTML}{5E5E5E}
+\definecolor{sf}{HTML}{0B5FA5}
+\definecolor{agg}{HTML}{2E7D4F}
+\definecolor{srv}{HTML}{C76B00}
+\tikzset{
+  >={Stealth[length=2.4mm]},
+  box/.style={draw=#1, line width=0.8pt, rounded corners=2pt, fill=#1!6, align=flush left,
+              font=\sffamily\footnotesize, text=ink, inner sep=4pt, text width=3.9cm},
+  num/.style={circle, fill=ink, text=white, font=\sffamily\bfseries\scriptsize,
+              inner sep=0pt, minimum size=4.0mm},
+  flow/.style={->, line width=1.0pt, draw=ink},
+  back/.style={->, line width=0.9pt, draw=muted, dashed},
+  lbl/.style={font=\sffamily\scriptsize, text=muted, align=center},
+}
+\newcommand{\n}[1]{\tikz[baseline=(c.base)]\node[num](c){#1};}
+\begin{document}
+\begin{tikzpicture}
+\node[box=muted] (nodes) {\textbf{Edge nodes} ($N$)\\[2pt]
+  Each request carries a $d$-dimensional semantic embedding $x_n$ and no service label.};
+\node[box=agg, right=19mm of nodes] (agg) {\textbf{Edge aggregators} ($A$)\\[2pt]
+  \n{2} Optional trimming.\\[1pt]
+  \n{3} E-step with the broadcast model $\theta_t$; local sufficient statistics.\\[1pt]
+  \n{6} Route the epoch's requests with $\theta_{t+1}$; count requests per component.};
+\node[box=sf, right=36mm of agg] (orch) {\textbf{Orchestrator}\\[2pt]
+  \n{5} Sum the statistics; online-EM update of $(w_k, m_k, v_k)$, giving $\theta_{t+1}$.\\[1pt]
+  \n{7} Pool shares $\pi_k$ = smoothed routed shares.};
+\node[box=srv, below=14mm of orch] (pools) {\textbf{Edge server pools} ($K$)\\[2pt]
+  \n{8} Capacity proportional to $\pi_k$; each request goes to its most probable component.};
+
+\draw[flow] (nodes) -- node[num, above=1.2mm] {1} node[lbl, below=1.2mm] {access\\$N d b$} (agg);
+\coordinate (aT) at ([yshift=11mm]agg.east);
+\coordinate (aM) at ([yshift=0mm]agg.east);
+\coordinate (aB) at ([yshift=-11mm]agg.east);
+\draw[flow] (aT) -- node[num, above=1.0mm, pos=0.12] {4} node[lbl, below=0.6mm] {statistics\\$A K(2d{+}1) b$} (aT -| orch.west);
+\draw[back] (aM -| orch.west) -- node[lbl, below=0.6mm] {model broadcast\\$A K(2d{+}1) b$} (aM);
+\draw[flow] (aB) -- node[num, above=1.0mm, pos=0.12] {6} node[lbl, below=0.6mm] {routed counts\\$A K b$} (aB -| orch.west);
+\draw[flow] (orch) -- node[right=1.5mm, lbl, align=left] {$\pi_k$, $m_k$} (pools);
+\draw[back] (pools.west) -| node[pos=0.27, above=1mm, num] {9} node[lbl, pos=0.27, below=1.2mm] {served demand of epoch $t$ shapes the requests of epoch $t{+}1$} (nodes.south);
+\end{tikzpicture}
+\end{document}

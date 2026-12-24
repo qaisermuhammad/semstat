@@ -1,0 +1,301 @@
+Level,Aligned,Seed,Epoch,Method,SLA
+0,False,12000,30,SemFlow (revised),0.2031
+0,False,12000,30,Online k-means,0.2126
+0,False,12000,30,Labelled upper bound,0.0
+0,False,12000,31,SemFlow (revised),0.1872
+0,False,12000,31,Online k-means,0.2054
+0,False,12000,31,Labelled upper bound,0.2069
+0,False,12000,32,SemFlow (revised),0.173
+0,False,12000,32,Online k-means,0.1995
+0,False,12000,32,Labelled upper bound,0.0
+0,False,12000,33,SemFlow (revised),0.1712
+0,False,12000,33,Online k-means,0.2033
+0,False,12000,33,Labelled upper bound,0.2855
+0,False,12000,34,SemFlow (revised),0.1673
+0,False,12000,34,Online k-means,0.19
+0,False,12000,34,Labelled upper bound,0.0
+0,False,12000,35,SemFlow (revised),0.1621
+0,False,12000,35,Online k-means,0.188
+0,False,12000,35,Labelled upper bound,0.0
+0,False,12000,36,SemFlow (revised),0.1574
+0,False,12000,36,Online k-means,0.1855
+0,False,12000,36,Labelled upper bound,0.0
+0,False,12000,37,SemFlow (revised),0.1587
+0,False,12000,37,Online k-means,0.1914
+0,False,12000,37,Labelled upper bound,0.0
+0,False,12000,38,SemFlow (revised),0.16
+0,False,12000,38,Online k-means,0.1871
+0,False,12000,38,Labelled upper bound,0.0
+0,False,12000,39,SemFlow (revised),0.1555
+0,False,12000,39,Online k-means,0.1761
+0,False,12000,39,Labelled upper bound,0.0
+0,False,12001,30,SemFlow (revised),0.0974
+0,False,12001,30,Online k-means,0.1308
+0,False,12001,30,Labelled upper bound,0.025
+0,False,12001,31,SemFlow (revised),0.098
+0,False,12001,31,Online k-means,0.1295
+0,False,12001,31,Labelled upper bound,0.0
+0,False,12001,32,SemFlow (revised),0.0976
+0,False,12001,32,Online k-means,0.1334
+0,False,12001,32,Labelled upper bound,0.0246
+0,False,12001,33,SemFlow (revised),0.1012
+0,False,12001,33,Online k-means,0.1381
+0,False,12001,33,Labelled upper bound,0.0272
+0,False,12001,34,SemFlow (revised),0.1636
+0,False,12001,34,Online k-means,0.1301
+0,False,12001,34,Labelled upper bound,0.0
+0,False,12001,35,SemFlow (revised),0.1021
+0,False,12001,35,Online k-means,0.1334
+0,False,12001,35,Labelled upper bound,0.0271
+0,False,12001,36,SemFlow (revised),0.0971
+0,False,12001,36,Online k-means,0.1244
+0,False,12001,36,Labelled upper bound,0.0
+0,False,12001,37,SemFlow (revised),0.0974
+0,False,12001,37,Online k-means,0.1236
+0,False,12001,37,Labelled upper bound,0.0
+0,False,12001,38,SemFlow (revised),0.1016
+0,False,12001,38,Online k-means,0.1235
+0,False,12001,38,Labelled upper bound,0.0531
+0,False,12001,39,SemFlow (revised),0.0995
+0,False,12001,39,Online k-means,0.1185
+0,False,12001,39,Labelled upper bound,0.0
+0,False,12002,30,SemFlow (revised),0.0886
+0,False,12002,30,Online k-means,0.1017
+0,False,12002,30,Labelled upper bound,0.0
+0,False,12002,31,SemFlow (revised),0.0867
+0,False,12002,31,Online k-means,0.0971
+0,False,12002,31,Labelled upper bound,0.0
+0,False,12002,32,SemFlow (revised),0.0886
+0,False,12002,32,Online k-means,0.1019
+0,False,12002,32,Labelled upper bound,0.0448
+0,False,12002,33,SemFlow (revised),0.0846
+0,False,12002,33,Online k-means,0.099
+0,False,12002,33,Labelled upper bound,0.046
+0,False,12002,34,SemFlow (revised),0.0925
+0,False,12002,34,Online k-means,0.1019
+0,False,12002,34,Labelled upper bound,0.0466
+0,False,12002,35,SemFlow (revised),0.1781
+0,False,12002,35,Online k-means,0.2018
+0,False,12002,35,Labelled upper bound,0.0
+0,False,12002,36,SemFlow (revised),0.0903
+0,False,12002,36,Online k-means,0.1034
+0,False,12002,36,Labelled upper bound,0.0466
+0,False,12002,37,SemFlow (revised),0.0877
+0,False,12002,37,Online k-means,0.0997
+0,False,12002,37,Labelled upper bound,0.0
+0,False,12002,38,SemFlow (revised),0.1722
+0,False,12002,38,Online k-means,0.097
+0,False,12002,38,Labelled upper bound,0.0
+0,False,12002,39,SemFlow (revised),0.0889
+0,False,12002,39,Online k-means,0.0984
+0,False,12002,39,Labelled upper bound,0.0
+0,False,12003,30,SemFlow (revised),0.1243
+0,False,12003,30,Online k-means,0.0454
+0,False,12003,30,Labelled upper bound,0.0
+0,False,12003,31,SemFlow (revised),0.1211
+0,False,12003,31,Online k-means,0.1021
+0,False,12003,31,Labelled upper bound,0.1171
+0,False,12003,32,SemFlow (revised),0.1295
+0,False,12003,32,Online k-means,0.0505
+0,False,12003,32,Labelled upper bound,0.1213
+0,False,12003,33,SemFlow (revised),0.1233
+0,False,12003,33,Online k-means,0.1649
+0,False,12003,33,Labelled upper bound,0.0324
+0,False,12003,34,SemFlow (revised),0.1272
+0,False,12003,34,Online k-means,0.0455
+0,False,12003,34,Labelled upper bound,0.0
+0,False,12003,35,SemFlow (revised),0.1272
+0,False,12003,35,Online k-means,0.0491
+0,False,12003,35,Labelled upper bound,0.0922
+0,False,12003,36,SemFlow (revised),0.1227
+0,False,12003,36,Online k-means,0.0497
+0,False,12003,36,Labelled upper bound,0.0315
+0,False,12003,37,SemFlow (revised),0.1224
+0,False,12003,37,Online k-means,0.0474
+0,False,12003,37,Labelled upper bound,0.0
+0,False,12003,38,SemFlow (revised),0.1963
+0,False,12003,38,Online k-means,0.0471
+0,False,12003,38,Labelled upper bound,0.0
+0,False,12003,39,SemFlow (revised),0.1214
+0,False,12003,39,Online k-means,0.0443
+0,False,12003,39,Labelled upper bound,0.031
+0,False,12004,30,SemFlow (revised),0.1633
+0,False,12004,30,Online k-means,0.0897
+0,False,12004,30,Labelled upper bound,0.0819
+0,False,12004,31,SemFlow (revised),0.0762
+0,False,12004,31,Online k-means,0.0932
+0,False,12004,31,Labelled upper bound,0.0
+0,False,12004,32,SemFlow (revised),0.0716
+0,False,12004,32,Online k-means,0.0875
+0,False,12004,32,Labelled upper bound,0.0
+0,False,12004,33,SemFlow (revised),0.0758
+0,False,12004,33,Online k-means,0.0919
+0,False,12004,33,Labelled upper bound,0.0
+0,False,12004,34,SemFlow (revised),0.0748
+0,False,12004,34,Online k-means,0.0861
+0,False,12004,34,Labelled upper bound,0.0
+0,False,12004,35,SemFlow (revised),0.074
+0,False,12004,35,Online k-means,0.0877
+0,False,12004,35,Labelled upper bound,0.0
+0,False,12004,36,SemFlow (revised),0.0705
+0,False,12004,36,Online k-means,0.0862
+0,False,12004,36,Labelled upper bound,0.0
+0,False,12004,37,SemFlow (revised),0.0763
+0,False,12004,37,Online k-means,0.087
+0,False,12004,37,Labelled upper bound,0.0458
+0,False,12004,38,SemFlow (revised),0.0717
+0,False,12004,38,Online k-means,0.0847
+0,False,12004,38,Labelled upper bound,0.0
+0,False,12004,39,SemFlow (revised),0.0708
+0,False,12004,39,Online k-means,0.0848
+0,False,12004,39,Labelled upper bound,0.0
+0,False,12005,30,SemFlow (revised),0.1286
+0,False,12005,30,Online k-means,0.1211
+0,False,12005,30,Labelled upper bound,0.0
+0,False,12005,31,SemFlow (revised),0.1159
+0,False,12005,31,Online k-means,0.1934
+0,False,12005,31,Labelled upper bound,0.0
+0,False,12005,32,SemFlow (revised),0.0399
+0,False,12005,32,Online k-means,0.2266
+0,False,12005,32,Labelled upper bound,0.0
+0,False,12005,33,SemFlow (revised),0.1171
+0,False,12005,33,Online k-means,0.1694
+0,False,12005,33,Labelled upper bound,0.0
+0,False,12005,34,SemFlow (revised),0.0414
+0,False,12005,34,Online k-means,0.0833
+0,False,12005,34,Labelled upper bound,0.0648
+0,False,12005,35,SemFlow (revised),0.0434
+0,False,12005,35,Online k-means,0.0828
+0,False,12005,35,Labelled upper bound,0.0
+0,False,12005,36,SemFlow (revised),0.1141
+0,False,12005,36,Online k-means,0.1544
+0,False,12005,36,Labelled upper bound,0.0
+0,False,12005,37,SemFlow (revised),0.039
+0,False,12005,37,Online k-means,0.1405
+0,False,12005,37,Labelled upper bound,0.0647
+0,False,12005,38,SemFlow (revised),0.0425
+0,False,12005,38,Online k-means,0.0703
+0,False,12005,38,Labelled upper bound,0.2075
+0,False,12005,39,SemFlow (revised),0.1137
+0,False,12005,39,Online k-means,0.1472
+0,False,12005,39,Labelled upper bound,0.0
+0,False,12006,30,SemFlow (revised),0.2051
+0,False,12006,30,Online k-means,0.2356
+0,False,12006,30,Labelled upper bound,0.0
+0,False,12006,31,SemFlow (revised),0.1128
+0,False,12006,31,Online k-means,0.2482
+0,False,12006,31,Labelled upper bound,0.0725
+0,False,12006,32,SemFlow (revised),0.1073
+0,False,12006,32,Online k-means,0.2497
+0,False,12006,32,Labelled upper bound,0.0497
+0,False,12006,33,SemFlow (revised),0.1103
+0,False,12006,33,Online k-means,0.2474
+0,False,12006,33,Labelled upper bound,0.0
+0,False,12006,34,SemFlow (revised),0.1115
+0,False,12006,34,Online k-means,0.0563
+0,False,12006,34,Labelled upper bound,0.0
+0,False,12006,35,SemFlow (revised),0.1085
+0,False,12006,35,Online k-means,0.2487
+0,False,12006,35,Labelled upper bound,0.0718
+0,False,12006,36,SemFlow (revised),0.1093
+0,False,12006,36,Online k-means,0.0496
+0,False,12006,36,Labelled upper bound,0.0
+0,False,12006,37,SemFlow (revised),0.1099
+0,False,12006,37,Online k-means,0.053
+0,False,12006,37,Labelled upper bound,0.1111
+0,False,12006,38,SemFlow (revised),0.1136
+0,False,12006,38,Online k-means,0.0543
+0,False,12006,38,Labelled upper bound,0.0
+0,False,12006,39,SemFlow (revised),0.1073
+0,False,12006,39,Online k-means,0.0493
+0,False,12006,39,Labelled upper bound,0.2055
+0,False,12007,30,SemFlow (revised),0.0312
+0,False,12007,30,Online k-means,0.0367
+0,False,12007,30,Labelled upper bound,0.0
+0,False,12007,31,SemFlow (revised),0.0303
+0,False,12007,31,Online k-means,0.0341
+0,False,12007,31,Labelled upper bound,0.0
+0,False,12007,32,SemFlow (revised),0.0317
+0,False,12007,32,Online k-means,0.034
+0,False,12007,32,Labelled upper bound,0.0897
+0,False,12007,33,SemFlow (revised),0.0302
+0,False,12007,33,Online k-means,0.1175
+0,False,12007,33,Labelled upper bound,0.0
+0,False,12007,34,SemFlow (revised),0.0324
+0,False,12007,34,Online k-means,0.0358
+0,False,12007,34,Labelled upper bound,0.0
+0,False,12007,35,SemFlow (revised),0.032
+0,False,12007,35,Online k-means,0.0349
+0,False,12007,35,Labelled upper bound,0.0
+0,False,12007,36,SemFlow (revised),0.0959
+0,False,12007,36,Online k-means,0.0381
+0,False,12007,36,Labelled upper bound,0.0
+0,False,12007,37,SemFlow (revised),0.0854
+0,False,12007,37,Online k-means,0.0353
+0,False,12007,37,Labelled upper bound,0.0
+0,False,12007,38,SemFlow (revised),0.0351
+0,False,12007,38,Online k-means,0.1977
+0,False,12007,38,Labelled upper bound,0.0
+0,False,12007,39,SemFlow (revised),0.0344
+0,False,12007,39,Online k-means,0.04
+0,False,12007,39,Labelled upper bound,0.1502
+0,False,12008,30,SemFlow (revised),0.1007
+0,False,12008,30,Online k-means,0.103
+0,False,12008,30,Labelled upper bound,0.0431
+0,False,12008,31,SemFlow (revised),0.1983
+0,False,12008,31,Online k-means,0.2003
+0,False,12008,31,Labelled upper bound,0.0805
+0,False,12008,32,SemFlow (revised),0.1008
+0,False,12008,32,Online k-means,0.1029
+0,False,12008,32,Labelled upper bound,0.0822
+0,False,12008,33,SemFlow (revised),0.1088
+0,False,12008,33,Online k-means,0.1059
+0,False,12008,33,Labelled upper bound,0.0
+0,False,12008,34,SemFlow (revised),0.1053
+0,False,12008,34,Online k-means,0.1043
+0,False,12008,34,Labelled upper bound,0.045
+0,False,12008,35,SemFlow (revised),0.1004
+0,False,12008,35,Online k-means,0.1021
+0,False,12008,35,Labelled upper bound,0.0836
+0,False,12008,36,SemFlow (revised),0.1873
+0,False,12008,36,Online k-means,0.1068
+0,False,12008,36,Labelled upper bound,0.1242
+0,False,12008,37,SemFlow (revised),0.1019
+0,False,12008,37,Online k-means,0.104
+0,False,12008,37,Labelled upper bound,0.0
+0,False,12008,38,SemFlow (revised),0.1029
+0,False,12008,38,Online k-means,0.1065
+0,False,12008,38,Labelled upper bound,0.0
+0,False,12008,39,SemFlow (revised),0.1069
+0,False,12008,39,Online k-means,0.1084
+0,False,12008,39,Labelled upper bound,0.0
+0,False,12009,30,SemFlow (revised),0.1338
+0,False,12009,30,Online k-means,0.062
+0,False,12009,30,Labelled upper bound,0.0931
+0,False,12009,31,SemFlow (revised),0.133
+0,False,12009,31,Online k-means,0.0606
+0,False,12009,31,Labelled upper bound,0.2081
+0,False,12009,32,SemFlow (revised),0.1266
+0,False,12009,32,Online k-means,0.0632
+0,False,12009,32,Labelled upper bound,0.0235
+0,False,12009,33,SemFlow (revised),0.1189
+0,False,12009,33,Online k-means,0.0627
+0,False,12009,33,Labelled upper bound,0.1103
+0,False,12009,34,SemFlow (revised),0.1017
+0,False,12009,34,Online k-means,0.0629
+0,False,12009,34,Labelled upper bound,0.0
+0,False,12009,35,SemFlow (revised),0.0884
+0,False,12009,35,Online k-means,0.0608
+0,False,12009,35,Labelled upper bound,0.2064
+0,False,12009,36,SemFlow (revised),0.1603
+0,False,12009,36,Online k-means,0.0627
+0,False,12009,36,Labelled upper bound,0.0251
+0,False,12009,37,SemFlow (revised),0.0724
+0,False,12009,37,Online k-means,0.1605
+0,False,12009,37,Labelled upper bound,0.0251
+0,False,12009,38,SemFlow (revised),0.0612
+0,False,12009,38,Online k-means,0.1534
+0,False,12009,38,Labelled upper bound,0.0
+0,False,12009,39,SemFlow (revised),0.0603
+0,False,12009,39,Online k-means,0.0618
+0,False,12009,39,Labelled upper bound,0.0

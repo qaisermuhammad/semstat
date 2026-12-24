@@ -1,0 +1,68 @@
+% Per-link control traffic of the four method families.
+% Operating point: N = 10^4 nodes, A = 10 aggregators, K = 5, d = 16, b = 16 bits.
+% Compile: pdflatex fig_links_comparison.tex
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{ink}{HTML}{222222}
+\definecolor{muted}{HTML}{5E5E5E}
+\definecolor{sf}{HTML}{0B5FA5}
+\definecolor{km}{HTML}{8A4FA8}
+\definecolor{lab}{HTML}{2E7D4F}
+\definecolor{nw}{HTML}{9A3B26}
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  tier/.style={draw=#1, line width=0.7pt, rounded corners=2pt, fill=#1!7, text=ink,
+               font=\sffamily\scriptsize, minimum width=3.35cm, minimum height=6.2mm, align=center},
+  up/.style={->, line width=0.9pt, draw=ink},
+  down/.style={->, line width=0.8pt, draw=muted, dashed},
+  val/.style={font=\sffamily\scriptsize, text=ink, align=center, inner sep=1pt},
+  hdr/.style={font=\sffamily\footnotesize\bfseries, align=center},
+  sub/.style={font=\sffamily\scriptsize, text=muted, align=center},
+  learn/.style={font=\sffamily\scriptsize, text=ink, align=center, text width=3.6cm},
+}
+% #1 x-shift, #2 colour, #3 title, #4 labels line, #5 access, #6 up, #7 down, #8 learns, #9 letter
+\newcommand{\col}[9]{
+  \begin{scope}[xshift=#1]
+  \node[hdr, text=#2] (h) at (0,0) {#9\ \ #3};
+  \node[sub, below=0.4mm of h] (s) {#4};
+  \node[tier=#2, below=4mm of s] (o) {Orchestrator};
+  \node[tier=#2, below=21mm of o] (a) {Aggregators ($A=10$)};
+  \node[tier=muted, below=13mm of a] (n) {Edge nodes ($N=10^4$)};
+  \draw[up] ([xshift=-9mm]n.north) -- ([xshift=-9mm]a.south);
+  \node[val, anchor=west] at ($([xshift=-8mm]n.north)!0.5!([xshift=-8mm]a.south)$) {#5};
+  \draw[up] ([xshift=-9mm]a.north) -- ([xshift=-9mm]o.south);
+  \node[val, anchor=west] at ($([xshift=-8mm]a.north)!0.3!([xshift=-8mm]o.south)$) {#6};
+  #7
+  \node[learn, below=2.5mm of n] {\textit{Orchestrator learns:}\\#8};
+  \end{scope}}
+\newcommand{\bcast}[1]{
+  \draw[down] ([xshift=13mm]o.south) -- ([xshift=13mm]a.north);
+  \node[val, text=muted, anchor=east] at ($([xshift=12mm]o.south)!0.22!([xshift=12mm]a.north)$) {#1};}
+\begin{document}
+\begin{tikzpicture}
+\col{0cm}{nw}{Node-wise telemetry}{needs service labels}
+  {\textbf{2.59 Mbit}\\[-1pt]{\color{muted}embedding + label}}
+  {\textbf{2.59 Mbit}\\[-1pt]{\color{muted}every report}}
+  {\node[val, text=muted, anchor=east] at ($(o.south)!0.22!(a.north)+(16mm,0)$) {no broadcast};}
+  {every labelled report}{(a)}
+\col{4.35cm}{lab}{Aggregator counts}{needs service labels}
+  {\textbf{30 kbit}\\[-1pt]{\color{muted}labels only}}
+  {\textbf{800 bit}\\[-1pt]{\color{muted}$K$ counts}}
+  {\node[val, text=muted, anchor=east] at ($(o.south)!0.22!(a.north)+(16mm,0)$) {no broadcast};}
+  {request count per service}{(b)}
+\col{8.7cm}{km}{Online k-means}{label-free}
+  {\textbf{2.56 Mbit}\\[-1pt]{\color{muted}embeddings}}
+  {\textbf{13.6 kbit}\\[-1pt]{\color{muted}counts,}\\[-1pt]{\color{muted}centroids}}
+  {\bcast{\textbf{12.8 kbit}\\[-1pt]centroids}}
+  {cluster sizes and centroids}{(c)}
+\col{13.05cm}{sf}{\textsc{SemFlow}}{label-free}
+  {\textbf{2.56 Mbit}\\[-1pt]{\color{muted}embeddings}}
+  {\textbf{27.2 kbit}\\[-1pt]{\color{muted}statistics,}\\[-1pt]{\color{muted}routed counts}}
+  {\bcast{\textbf{26.4 kbit}\\[-1pt]model}}
+  {weights, means, variances\\and routed shares}{(d)}
+\end{tikzpicture}
+\end{document}

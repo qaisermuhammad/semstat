@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------
+# Python, environments and tools
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.conda/
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX build by-products (figure sources are compiled locally)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# Secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# ---------------------------------------------------------------
+# Local working files (not distributed)
+# ---------------------------------------------------------------
+INTERNAL_README.md
+REVISION_NOTES.md
+manuscript/
+manuscript_rev1/
+_submitted_2026-06-14/
+COMPNW112995.pdf
+*.docx
+
+# Earlier (v1) pipeline and its outputs
+main.py
+generate_graphs.py
+results/
+figures/
+results_legacy_rerun/
+
+# Local tools and their outputs
+scripts/audit_numbers.py
+scripts/audit_paper_artifacts.py
+scripts/audit_references_network.py
+scripts/build_comnet_sota_mapping.py
+scripts/update_submission_documents.py
+scripts/verify_reference_metadata.py
+scripts/figure_overlap_check.py
+results_rev1/audit_numbers.txt
+results_rev1/manuscript_numbers.txt
+
+# Scratch, previews and local checks
+results_rev1/_scratch/
+figures_rev1/_check/
+smoke_results/
+smoke_figures/
+tmp_3gpp_verify/
+tmp_inspect/
+semstat_*.png

@@ -1,0 +1,7 @@
+Method,d,K,SamplesPerEpoch,SecondsPerUpdate,Machine
+SemFlow routed-count pass,16,5,1000,0.0006822542999543657,"x86_64, Python 3.10.12, single process"
+SemFlow routed-count pass,16,5,10000,0.0031777596999745584,"x86_64, Python 3.10.12, single process"
+SemFlow routed-count pass,16,5,100000,0.06791192400002426,"x86_64, Python 3.10.12, single process"
+SemFlow routed-count pass,32,10,1000,0.0015504462000535569,"x86_64, Python 3.10.12, single process"
+SemFlow routed-count pass,32,10,10000,0.00991038740003205,"x86_64, Python 3.10.12, single process"
+SemFlow routed-count pass,32,10,100000,0.23910140599976634,"x86_64, Python 3.10.12, single process"

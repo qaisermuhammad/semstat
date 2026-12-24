@@ -1,0 +1,15 @@
+name: semflow
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.24.0
+  - scipy>=1.10.0
+  - matplotlib>=3.7.0
+  - pandas>=2.0.0
+  - scikit-learn>=1.3.0
+  - pytest
+  - pip
+  - pip:
+      - edge-sim-py  # Optional dependency for real-world simulation
